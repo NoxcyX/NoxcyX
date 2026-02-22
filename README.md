@@ -26,7 +26,7 @@ I'M A DEVELOPER WHO ENJOYS SOLVING COMPLEX PROBLEMS WITH PYTHON AND CREATING PRO
 
 ### 📁 CURRENT PROJECTS
 - **[Nex AI](https://github.com/NoxcyX/Nex)**: A Python-based intelligent voice assistant for automation.
-- **Hardware Dashboard**: Real-time monitoring for **Ryzen 5 5600 & RX 570** setups.
+- **Hardware Dashboard**: Real-time monitoring for setups.
 - **NexTech Store**: Professional technical support and optimization services.
 
 ---
